@@ -249,3 +249,44 @@
 ##### #1000: M
 - [ ] Paragraphen benutzen
 - [ ] Links korrigieren
+
+##### #1001: Nicht perfekt
+- [ ] Links korrigieren
+- [ ] Paragraphen benutzen
+
+##### #1004: Bauch
+- [ ] Link korrigieren
+
+##### #1015: Möglich
+- [ ] Link korrigieren
+
+##### #1017: Dumm?
+- [ ] Links korrigieren
+- [ ] Paragraphen benutzen
+
+##### #1018: Möhren
+- [ ] Link korrigieren
+- [ ] Paragraphen benutzen
+
+##### #1019: Auch toll
+- [ ] Links korrigieren
+
+##### #1021: Aus Büchern
+- [ ] Links korrigieren
+- [ ] Paragraphen benutzen
+
+##### #1025: Wissen
+- [ ] Links korrigieren
+
+##### #1027: Noch mehr
+- [ ] Links korrigieren
+- [ ] Paragraphen benutzen
+
+##### #1032: Fliege
+- [ ] Links korrigieren
+
+##### #1038: Nicht unsichtbar
+- [ ] Links korrigieren
+
+##### #1047: Kochen
+- [ ] Link korrigieren
