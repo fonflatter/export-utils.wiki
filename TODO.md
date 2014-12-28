@@ -8,3 +8,11 @@
 * #209: Fährtensuche
  * Bild umziehen
  * alt-Text korrigieren
+* #353: Reis
+ * Link korrigieren
+* #506: Ich gebe auf
+ * Videolink korrigieren
+ * ilike-Link ersetzen?
+#507: Die Schachtel
+ * Videolink korrigieren
+ * ilike-Link ersetzen?
