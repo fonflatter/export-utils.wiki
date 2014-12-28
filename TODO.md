@@ -213,5 +213,39 @@
 ##### #943: Käfer im Regen
 - [ ] Link korrigieren
 
-#944: Die Befürchtung
+##### #944: Die Befürchtung
 - [ ] Link korrigieren
+
+##### #959: Gleichberechtigung
+- [ ] Links korrigieren
+
+##### #962: Zeitreisen
+- [ ] Link korrigieren
+- [ ] Paragraphen benutzen
+
+##### #964: Das erste Wesen
+- [ ] Link korrigieren
+
+##### #973: Jagd
+- [ ] Links korrigieren
+
+##### #977: Flagge
+- [ ] Paragraphen benutzen
+- [ ] Link korrigieren
+
+##### #985: Schnitzen
+- [ ] Link korrigieren
+
+##### #996: Mathematisch
+- [ ] Paragraphen benutzen
+- [ ] Link korrigieren
+
+##### #997: Melone
+- [ ] Paragraphen benutzen
+
+##### #999: Kicher!
+- [ ] Paragraphen benutzen
+
+##### #1000: M
+- [ ] Paragraphen benutzen
+- [ ] Links korrigieren
