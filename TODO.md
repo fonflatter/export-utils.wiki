@@ -73,3 +73,54 @@
 
 ##### #792: Beruf
 - [ ] Absätze benutzen
+
+##### #802: Anschein
+- [ ] Links korrigieren
+
+##### #803: Wunsch
+- [ ] Links korrigieren
+
+##### #805: So vergesslich
+- [ ] Links korrigieren
+- [ ] target-Attribute entfernen
+- [ ] Absätze benutzen
+
+##### #806: In der Ausstellung
+- [ ] Absätze benutzen
+
+##### #807: Laubbäume
+- [ ] Links korrigieren
+
+##### #809: Schnecke
+- [ ] Link korrigieren
+
+##### #811: Es gibt
+- [ ] Link korrigieren
+
+##### #813: Alles
+- [ ] Link korrigieren
+
+##### #814: Schneeflöckchen
+- [ ] Link korrigieren
+
+##### #815: Streifen
+- [ ] Link korrigieren
+
+##### #816: Weisheit
+- [ ] Link korrigieren
+
+##### #820: Selbstgebastelt
+- [ ] Link korrigieren
+
+##### #822: Motten
+- [ ] Link korrigieren
+
+##### #833: Feuerwerk
+- [ ] b-Tag entfernen
+- [ ] Absätze benutzen
+
+##### #837: Der Trick
+- [ ] tagrte-Attribut entfernen
+
+##### #840: Die Pfütze
+- [ ] Links korrigieren
