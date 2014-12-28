@@ -32,3 +32,9 @@
 * #700: T-Shirt
 - [ ] tagret-Attribut von Link entfernen
 - [ ] Links korrigieren
+* #705: Wortlos
+- [ ] Link korrigieren
+* #708: Besonders
+- [ ] Link korrigieren
+* #712: Plitsch-Platsch
+- [ ] Link korrigieren
