@@ -185,3 +185,33 @@
 
 ##### #898: Fidibus
 - [ ] Link korrigieren
+
+##### #910: Geduld
+- [ ] Link korrigieren
+
+##### #916: Hennen
+- [ ] Absätze benutzen
+
+##### #920: Kochbuch
+- [ ] Link korrigieren
+
+##### #924: Aufwändig
+- [ ] tagret-Attribut entfernen
+
+##### #927: Wu-huu!
+- [ ] Links korrigieren
+
+##### #929: Offensichtlich
+- [ ] Link korrigieren
+
+##### #930: Gurke
+- [ ] Link korrigieren
+
+##### #936: Schloss
+- [ ] Links korrigieren
+
+##### #943: Käfer im Regen
+- [ ] Link korrigieren
+
+#944: Die Befürchtung
+- [ ] Link korrigieren
