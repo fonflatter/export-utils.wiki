@@ -19,3 +19,7 @@
 * #522: Optimist
 - [ ] Videolink korrigieren
 - [ ] ilike-Link ersetzen?
+* #555: Schnupper
+- [ ] Links korrigieren
+* #582: Der Stock
+- [ ] Link korrigieren
