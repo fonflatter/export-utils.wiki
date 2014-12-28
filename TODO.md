@@ -23,3 +23,12 @@
 - [ ] Links korrigieren
 * #582: Der Stock
 - [ ] Link korrigieren
+* #611: Etwas ging schief
+- [ ] Formatierung korrigieren
+* #666: Monster
+- [ ] name-Attribute von Link entfernen
+* #686: Elefanten
+- [ ] Link korrigieren?
+* #700: T-Shirt
+- [ ] tagret-Attribut von Link entfernen
+- [ ] Links korrigieren
