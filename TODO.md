@@ -124,3 +124,64 @@
 
 ##### #840: Die Pfütze
 - [ ] Links korrigieren
+
+##### #854: Essen
+- [ ] Links korrigieren
+
+##### #859: Mondhimmel
+- [ ] Links korrigieren
+
+##### #865: China III
+- [ ] Link korrigieren
+
+##### #866: Maulwürfe
+- [ ] Links korrigieren
+
+##### #867: Messer
+- [ ] Links korrigieren
+
+##### #868: Gemessen
+- [ ] Link korrigieren
+
+##### #869: Zukunft
+- [ ] Link korrigieren
+
+##### #870: Hören
+- [ ] Link korrigieren
+
+##### #871: Gelesen
+- [ ] Link korrigieren
+
+##### #872: Zylinder
+- [ ] Link korrigieren
+
+##### #873: Unsichtbar
+- [ ] Link korrigieren
+
+##### #874: Zu eitel
+- [ ] Link korrigieren
+
+##### #880: Das neue Buch
+- [ ] Videolink korrigieren
+
+##### #887: Auf Englisch
+- [ ] Link korrigieren
+
+##### #890: Ächz
+- [ ] Link korrigieren
+
+##### #891: Die Frage
+- [ ] Link korrigieren
+- [ ] Absätze benutzen
+
+##### #892: Augenblick
+- [ ] Link korrigieren
+
+##### #896: Radiergummi
+- [ ] Link korrigieren
+
+##### #897: Löcher
+- [ ] Link korrigieren
+
+##### #898: Fidibus
+- [ ] Link korrigieren
