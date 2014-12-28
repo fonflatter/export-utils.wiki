@@ -62,7 +62,7 @@
 
 ##### #774: Kälter und kälter
 - [ ] Link korrigieren
-- [ ] schließendes <a>-Tag ergänzen
+- [ ] schließendes a-Tag ergänzen
 
 ##### #775: Eins
 - [ ] Links korrigieren
