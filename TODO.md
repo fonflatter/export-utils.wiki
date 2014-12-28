@@ -1,40 +1,58 @@
-* #96: Das schönste Geschenk
+##### #96: Das schönste Geschenk
 - [ ] Bild umziehen
 - [ ] Bildbreite entfernen
 - [ ] alt-Text ergänzen
-* #125: Seltsam
+
+##### #125: Seltsam
 - [ ] Bilder umziehen
 - [ ] Link 1280x1024 korrigieren
-* #209: Fährtensuche
+
+##### #209: Fährtensuche
 - [ ] Bild umziehen
 - [ ] alt-Text korrigieren
-* #353: Reis
+
+##### #353: Reis
 - [ ] Link korrigieren
-* #506: Ich gebe auf
+
+##### #506: Ich gebe auf
 - [ ] Videolink korrigieren
 - [ ] ilike-Link ersetzen?
-* #507: Die Schachtel
+
+##### #507: Die Schachtel
 - [ ] Videolink korrigieren
 - [ ] ilike-Link ersetzen?
-* #522: Optimist
+
+##### #522: Optimist
 - [ ] Videolink korrigieren
 - [ ] ilike-Link ersetzen?
-* #555: Schnupper
+
+##### #555: Schnupper
 - [ ] Links korrigieren
-* #582: Der Stock
+
+##### #582: Der Stock
 - [ ] Link korrigieren
-* #611: Etwas ging schief
+
+##### #611: Etwas ging schief
 - [ ] Formatierung korrigieren
-* #666: Monster
+
+##### #666: Monster
 - [ ] name-Attribute von Link entfernen
-* #686: Elefanten
+
+##### #686: Elefanten
 - [ ] Link korrigieren?
-* #700: T-Shirt
+
+##### #700: T-Shirt
 - [ ] tagret-Attribut von Link entfernen
 - [ ] Links korrigieren
-* #705: Wortlos
+
+##### #705: Wortlos
 - [ ] Link korrigieren
-* #708: Besonders
+
+##### #708: Besonders
 - [ ] Link korrigieren
-* #712: Plitsch-Platsch
+
+##### #712: Plitsch-Platsch
+- [ ] Link korrigieren
+
+##### #752: Sicherlich
 - [ ] Link korrigieren
