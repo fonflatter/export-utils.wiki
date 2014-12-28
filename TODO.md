@@ -56,3 +56,20 @@
 
 ##### #752: Sicherlich
 - [ ] Link korrigieren
+
+##### #773: Nieselregen
+- [ ] Links korrigieren
+
+##### #774: Kälter und kälter
+- [ ] Link korrigieren
+- [ ] schließendes <a>-Tag ergänzen
+
+##### #775: Eins
+- [ ] Links korrigieren
+- [ ] Absätze benutzen
+
+##### #785: Vielfalt
+- [ ] Links korrigieren
+
+##### #792: Beruf
+- [ ] Absätze benutzen
